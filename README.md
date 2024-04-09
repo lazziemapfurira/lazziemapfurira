@@ -11,8 +11,9 @@
 - Feel free to check my repository
 
 ### Skills
-- 📊 Data Analysis
+- 📊 Data Analytics
 - 📈 Data Visualization
+- 👨🏽‍💻 Machine Learning
 - 💻 Python
 - 📉 Power BI
 - 🎨 SQL
