@@ -6,7 +6,7 @@
 - 💞️ I’m always eager to collaborate or discuss on any data science related projects or topics.
 #### 📫 How to get in touch
 - 📧 Feel free to reach out to me via email: [mapfuriralaz@gmail.com ](mailto:mapfuriralaz@gmail.com )
-- 💬 Connect with me on [LinkedIn](linkedin.com/in/lazarusmapfurira10)
+- 💬 Connect with me on [LinkedIn](https://www.linkedin.com/in/lazarusmapfurira10/)
 ### Projects
 - Feel free to check my repository
 
