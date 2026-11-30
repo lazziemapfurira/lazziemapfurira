@@ -22,12 +22,13 @@ Highlights: SQL data-quality checks before every release, automated reconciliati
 | Project | What it shows |
 |---|---|
 | [**Fit.ly Customer Churn Analysis**](https://github.com/lazziemapfurira/fitly-churn-analysis) | Cleaned and joined 3 data sources; found that slow support (88% vs 3% churn) and low engagement drive churn; designed a leadership KPI and retention plan |
-| [**MoMo Fraud & Revenue Assurance Engine**](https://github.com/lazziemapfurira/momo-fraud-ra-engine) | Fraud detection and revenue assurance for mobile-money transactions *(in progress)* |
-| [**Loan Default Prediction App**](https://github.com/lazziemapfurira/Loan-default-prediction-app) | Credit-risk classification model for loan applicants |
-| [**Loan Default Prediction using Alternative Data**](https://github.com/lazziemapfurira/Loan-default-prediction-using-alternative-data) | Credit scoring with non-traditional data |
-| [**Amazing Mart Sales Analysis (Power BI)**](https://github.com/lazziemapfurira/Amazing-Mart-Data-analysis-using-Power-BI) | Interactive retail sales dashboard |
-| [**Bank Customer Churn Prediction**](https://github.com/lazziemapfurira/Bank-customer-Churn-Prediction) | Predicting which bank customers will leave |
-| [**Google Data Analytics Capstone**](https://github.com/lazziemapfurira/Google-Data-Analytics-Certification-Capstone-Casestudy-1) | End-to-end case study: ask, prepare, process, analyse, share, act |
+| [**Default Risk Prediction App**](https://github.com/lazziemapfurira/Loan-default-prediction-app) | Streamlit app serving XGBoost and LightGBM credit-risk models (AUC up to 0.88), with SHAP explanations |
+| [**Loan Default Prediction using Alternative Data**](https://github.com/lazziemapfurira/Loan-default-prediction-using-alternative-data) | Feature engineering on repayment behaviour, social-circle defaults and affordability ratios |
+| [**Bank Customer Churn**](https://github.com/lazziemapfurira/Bank-customer-Churn-Prediction) | 10,000 customers: churn peaks at 56% for ages 51–60 and doubles in Germany; Random Forest at 85.8% accuracy |
+| [**Amazing Mart Sales Dashboard (Power BI)**](https://github.com/lazziemapfurira/Amazing-Mart-Data-analysis-using-Power-BI) | Star-schema model and DAX; showed that discounts above 20% lose money |
+| [**Global Terrorism Dashboard (Power BI)**](https://github.com/lazziemapfurira/Global-Terrorism-Analysis) | Interactive dashboard of 137K incidents by region, target, method and time |
+
+🔨 **Currently building:** a mobile-money fraud detection and revenue assurance engine.
 
 #### 🛠️ Tech stack
 ![SQL](https://img.shields.io/badge/SQL-SQL%20Server%20%7C%20PostgreSQL-336791?logo=postgresql&logoColor=white)
