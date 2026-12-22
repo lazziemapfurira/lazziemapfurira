@@ -1,6 +1,6 @@
 ### Hi, I'm Lazarus Mapfurira 👋
 
-**Data Analyst | BI Analyst** · Harare, Zimbabwe (GMT+2) · 🟢 **Open to work**
+**Data Scientist | Data Analyst | BI Analyst** · Harare, Zimbabwe (GMT+2) · 🟢 **Open to work**
 
 I turn messy, multi-source data into clear KPIs, dashboards and decisions. I hold a BSc Honours in Data Science & Informatics (2.1) from the University of Zimbabwe and have experience across banking, analytics consultancy and IT support.
 
