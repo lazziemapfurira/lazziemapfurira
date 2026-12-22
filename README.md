@@ -5,7 +5,7 @@
 I turn messy, multi-source data into clear KPIs, dashboards and decisions. I hold a BSc Honours in Data Science & Informatics (2.1) from the University of Zimbabwe and have experience across banking, analytics consultancy and IT support.
 
 #### 🔍 What I'm looking for
-- Data Analyst, BI Analyst or Graduate Trainee roles in data, finance or IT
+- Data Scientist, Data Analyst, BI Analyst or Graduate Trainee roles in data, finance or IT
 - On-site in Harare or remote (comfortable working asynchronously across time zones)
 - Particularly interested in banking, fintech, telecoms and revenue assurance
 
