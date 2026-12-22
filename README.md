@@ -40,7 +40,6 @@ Highlights: SQL data-quality checks before every release, automated reconciliati
 #### 📜 Certifications
 - Google Data Analytics Professional Certificate
 - DataCamp Associate Data Analyst
-- DataCamp Introduction to AI Agents
 
 #### 📫 Get in touch
 - 📧 [mapfuriralaz@gmail.com](mailto:mapfuriralaz@gmail.com)
